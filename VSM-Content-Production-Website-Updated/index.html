@@ -214,7 +214,16 @@ F.onsubmit=async e=>{e.preventDefault();if(busy)return;
  const key=JSON.stringify(d);if(key===done){N.textContent="You have already sent this inquiry.";return}
  d.elapsed=(Date.now()-start)/1000;busy=true;const btn=F.querySelector("button");btn.disabled=true;btn.textContent="Sending…";N.textContent="";
  try{const r=await fetch("/api/inquiry",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(d)});
-  const j=await r.json();if(!r.ok||!j.ok)throw new Error(j.message);
+  
+const r = await fetch(
+  "https://script.google.com/macros/s/AKfycbywx9WqF9avzb1PeS7ADsTItbDXnWPBN6M0-wwO5VJmBuHgHmCg0bO3epFXLQyQcfQm/exec",
+  {
+    method: "POST",
+    mode: "no-cors",
+    body: JSON.stringify(d)
+  }
+);
+
   done=key;F.reset();$("#thanks").hidden=false;$("#home-btn").focus();
  }catch(err){N.textContent="Your inquiry was not sent. Please try again, or message us on Instagram."+(err.message&&!/JSON|fetch/i.test(err.message)?" ("+err.message+")":"")}
  busy=false;btn.disabled=false;btn.textContent="Submit Inquiry"};
