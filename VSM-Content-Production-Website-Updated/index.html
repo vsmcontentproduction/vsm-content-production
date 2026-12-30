@@ -4,235 +4,275 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>VSM Content Production | Video & Reels Agency in Panipat</title>
-<meta name="claude:search" content="A dark, cinematic agency website for VSM Content Production in Panipat. Visitors browse services for creators and businesses, filter a video portfolio, read the process and FAQ, and prepare a WhatsApp project enquiry.">
 <meta name="description" content="Content production in Panipat: concepts, scripts, shoots, editing, reels, ad films and publishing support for creators and businesses.">
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;800&family=Unbounded:wght@500;800&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:dark;--bg:#09080d;--card:#15121d;--ink:#fff;--mute:#b5aec4;--or:#ff6a1f;--pu:#8b3dff;--line:#2c2738;box-sizing:border-box;padding:env(safe-area-inset-top,0) 0 env(safe-area-inset-bottom,0)}
+:root{color-scheme:dark;--bg:#08080c;--card:#12121a;--ink:#f7f6fb;--mute:#aaa8b8;--or:#ff7138;--pu:#9565ff;--line:#292735;box-sizing:border-box;padding:env(safe-area-inset-top,0) 0 env(safe-area-inset-bottom,0)}
 *{box-sizing:border-box;margin:0}
 html{scroll-behavior:smooth;scroll-padding-top:calc(72px + env(safe-area-inset-top,0px))}
-body{background:var(--bg);color:var(--ink);font:400 16px/1.6 Manrope,system-ui,sans-serif}
-body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0);background:var(--bg);z-index:10}
+body{background:radial-gradient(ellipse at 78% 4%,#29164a33,transparent 34%),var(--bg);color:var(--ink);font:400 14px/1.65 Manrope,system-ui,sans-serif;overflow-x:hidden}
 h1,h2,h3{font-family:Unbounded,Manrope,sans-serif;line-height:1.15}
-h2{font-size:clamp(1.6rem,4.5vw,2.8rem);margin-bottom:18px;max-width:20ch}
+h2{font-family:Manrope,sans-serif;font-size:clamp(24px,3vw,35px);letter-spacing:-.045em;margin-bottom:14px;max-width:19ch}
 a{color:inherit}
-header{position:sticky;top:env(safe-area-inset-top,0);z-index:9;background:#09080df2;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;align-items:center;padding:12px 5vw;gap:10px}
-header b{font:800 1.1rem Unbounded,sans-serif}
-nav{display:flex;gap:18px;font-size:.9rem}nav a{text-decoration:none}
+header{position:sticky;top:env(safe-area-inset-top,0);z-index:9;background:#09080df2;backdrop-filter:blur(18px);border-bottom:1px solid var(--line);display:flex;justify-content:space-between;align-items:center;padding:10px clamp(18px,4vw,56px);gap:14px}
+header b{font:800 1rem Unbounded,sans-serif;letter-spacing:.08em}
+nav{display:flex;gap:18px;font-size:12px}
+nav a{text-decoration:none;color:#d7d3e1}
+nav a:hover{color:var(--or)}
 #menu{display:none}
-.btn{display:inline-block;background:var(--or);color:#140700;border:0;border-radius:40px;padding:13px 24px;font:800 .95rem Manrope,sans-serif;text-decoration:none;cursor:pointer;transition:.25s}
-.btn:hover{transform:translateY(-2px);box-shadow:0 8px 30px #ff6a1f66}
+.btn{display:inline-block;background:var(--or);color:#140700;border:0;border-radius:9px;padding:11px 18px;font:800 13px Manrope,sans-serif;text-decoration:none;cursor:pointer;transition:.25s}
+.btn:hover{transform:translateY(-2px)}
 .ghost{background:transparent;color:#fff;border:1px solid #fff6}
-section{padding:84px 5vw;max-width:1240px;margin:auto}
-p{max-width:62ch;color:var(--mute)}
-.hero{max-width:none;min-height:88vh;display:grid;place-content:center;text-align:center;justify-items:center;position:relative;overflow:hidden;gap:20px}
-.hero::before{content:"";position:absolute;inset:-30%;background:radial-gradient(circle at 30% 40%,#8b3dff66,transparent 35%),radial-gradient(circle at 70% 65%,#ff6a1f55,transparent 32%);animation:drift 14s ease-in-out infinite alternate}
-@keyframes drift{to{transform:translate(8%,-5%) rotate(12deg)}}
-.hero>*{position:relative}
-.frame{position:absolute;inset:24px;pointer-events:none;border:2px solid #fff8;clip-path:polygon(0 0,50px 0,50px 3px,calc(100% - 50px) 3px,calc(100% - 50px) 0,100% 0,100% 50px,calc(100% - 3px) 50px,calc(100% - 3px) calc(100% - 50px),100% calc(100% - 50px),100% 100%,calc(100% - 50px) 100%,calc(100% - 50px) calc(100% - 3px),50px calc(100% - 3px),50px 100%,0 100%,0 calc(100% - 50px),3px calc(100% - 50px),3px 50px,0 50px)}
-h1{font-size:clamp(5rem,24vw,15rem);font-weight:800;line-height:.9;background:linear-gradient(100deg,#fff 30%,var(--or),var(--pu));-webkit-background-clip:text;background-clip:text;color:transparent}
-h1 span{display:block;font-size:clamp(1rem,3.6vw,2.2rem);color:#fff;margin-top:12px}
-.row{display:flex;flex-wrap:wrap;gap:12px}
-.chips{display:flex;flex-wrap:wrap;gap:8px;margin:22px 0;list-style:none;padding:0}
-.chips li{border:1px solid var(--line);border-radius:30px;padding:6px 14px;font-size:.87rem}
-.grid{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));margin-top:28px}
+section{width:min(100%,1320px);padding:clamp(42px,5.5vw,76px) clamp(20px,5vw,68px);margin:auto}
+p{max-width:62ch;color:#b9b6c4;line-height:1.75}
+.hero{display:grid;grid-template-columns:1.1fr .9fr;align-items:center;gap:40px;min-height:min(640px,calc(100svh - 70px));padding:36px 6vw}
+.hero h1{font-family:Manrope,sans-serif;font-weight:800;letter-spacing:-.065em;font-size:clamp(34px,5vw,66px);line-height:1.02;max-width:12ch}
+.brand{font-size:12px;letter-spacing:.13em;text-transform:uppercase;color:#ff9a71;font-weight:800}
+.row{display:flex;flex-wrap:wrap;gap:12px;margin-top:12px}
+.stage{display:flex;align-items:center;justify-content:center}
+.phone{width:clamp(90px,11vw,160px);aspect-ratio:9/17;border-radius:20px;border:1px solid #ffffff30;background:linear-gradient(145deg,#a16cff,#211432 48%,#f36b36)}
+.p1{transform:rotate(-9deg) translateX(24px);opacity:.6}
+.p3{transform:rotate(9deg) translateX(-24px);opacity:.6}
+.p2{width:clamp(130px,15vw,215px);z-index:1;position:relative;padding:14px;font-size:12px;background:linear-gradient(160deg,#2b1948,#111018 60%,#8a351d)}
+.p2 i{font-style:normal;color:#ffb08e}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0;list-style:none;padding:0}
+.chips li{border:1px solid #373242;border-radius:30px;padding:6px 12px;font-size:12px;background:#ffffff05;color:#d4d0dc}
+.grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));margin-top:22px}
 .card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px}
-.duo{grid-template-columns:repeat(auto-fit,minmax(min(100%,440px),1fr))}
-.duo .card{border-top:4px solid var(--pu)}.duo .card+.card{border-top-color:var(--or)}
-.flow{font:500 clamp(1rem,3vw,1.6rem)/2 Unbounded,sans-serif;margin:24px 0;color:var(--or)}
-.shot{aspect-ratio:9/13;border-radius:12px;display:grid;place-content:center;background:linear-gradient(160deg,#3a1b78,#15121d 55%,#8a3208);background-size:cover;background-position:center;text-decoration:none;font-size:2.6rem;margin-bottom:14px;transition:.3s}
-.shot:hover{filter:brightness(1.35);transform:scale(1.02)}
-.card h3{font-size:1rem;margin-bottom:8px}
-dl{display:grid;grid-template-columns:1fr 1fr;gap:6px;font-size:.72rem;margin:12px 0;color:var(--mute)}dd{color:#fff}
-.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));text-align:center;gap:20px}
-.stats b{display:block;font:800 3.4rem Unbounded,sans-serif;color:var(--or)}
-.time{list-style:none;padding:0;border-left:2px solid var(--pu);margin-top:28px}
-.time li{padding:0 0 28px 26px;position:relative}
-.time li::before{content:"";position:absolute;left:-8px;top:6px;width:14px;height:14px;border-radius:50%;background:var(--or);box-shadow:0 0 16px var(--or)}
-details{border-bottom:1px solid var(--line);padding:16px 0}summary{cursor:pointer;font-weight:800}
-.cta{text-align:center;background:linear-gradient(120deg,#3b1782,#8b3210);padding:56px 5vw}
+.duo{grid-template-columns:repeat(2,minmax(0,1fr))}
+.duo .card{border-top:2px solid var(--pu)}
+.duo .card+.card{border-top-color:var(--or)}
+.flow{font:500 clamp(12px,1.5vw,17px)/1.8 Unbounded,sans-serif;color:var(--or);padding:14px 18px;border-left:2px solid var(--or);background:#ff713812;margin:16px 0}
+.shot{aspect-ratio:4/5;border-radius:12px;display:grid;place-content:center;background:linear-gradient(145deg,#3a2256,#17131f 58%,#7b351d);text-decoration:none;font-size:1.8rem;margin-bottom:12px}
+dl{display:grid;grid-template-columns:1fr 1fr;gap:8px;font-size:11px;margin:10px 0;color:var(--mute)}
+dl div{padding:7px 8px;border-radius:8px;background:#ffffff07}
+dd{color:#fff}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;text-align:center}
+.stats>div{padding:18px 10px;border:1px solid var(--line);border-radius:14px;background:#ffffff04}
+.stats b{display:block;font:800 28px Unbounded,sans-serif;color:var(--or)}
+.time{display:flex;flex-wrap:wrap;gap:10px;list-style:none;padding:0;margin-top:20px}
+.time li{flex:1 1 180px;padding:16px 14px;background:#ffffff04;border:1px solid var(--line);border-top:2px solid var(--pu);border-radius:12px}
+details{border-bottom:1px solid var(--line);padding:16px 0}
+summary{cursor:pointer;font-weight:800}
+.cta{text-align:center;background:linear-gradient(120deg,#211533,#24130f);padding:48px 20px;border-block:1px solid #382744}
 .cta h2{margin-inline:auto}
-form{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));margin-top:28px}
-label{font-size:.85rem;display:grid;gap:5px}
-input,select,textarea{width:100%;background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:10px;padding:12px;font:16px Manrope,sans-serif}
+.split{display:grid;grid-template-columns:.75fr 1.25fr;gap:40px;align-items:start}
+form{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));padding:24px;border:1px solid var(--line);border-radius:18px;background:var(--card)}
+label{font-size:12px;display:grid;gap:5px}
+input,select,textarea{width:100%;background:#0c0b11;color:var(--ink);border:1px solid #34303d;border-radius:8px;padding:11px 12px;font:14px Manrope,sans-serif}
 .wide{grid-column:1/-1}
-#note{color:#ffc49f;white-space:pre-wrap}
-.wa{position:fixed;right:16px;bottom:0;margin-bottom:calc(16px + env(safe-area-inset-bottom,0px));background:#25d366;z-index:8}
-footer{padding:40px 5vw 100px;text-align:center;color:var(--mute)}
-@media(max-width:860px){#menu{display:block;background:none;border:1px solid var(--line);color:#fff;border-radius:8px;padding:8px 12px}header .btn{margin-left:auto;padding:8px 14px}nav{display:none;position:absolute;top:100%;left:0;right:0;background:var(--bg);flex-direction:column;padding:20px 5vw}nav.open{display:flex}}
-@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
-
-body{font-size:15px;overflow-x:hidden}p{font-size:clamp(13px,1.1vw,15px)}
-h2{font-size:clamp(24px,3vw,36px);margin-bottom:12px}.card h2{font-size:clamp(20px,2vw,23px)}.card h3,.time h3{font-size:clamp(17px,1.4vw,19px)}
-header{padding:10px 5vw}nav{font-size:14px}.btn{font-size:14px;padding:10px 20px}section{padding:52px 5vw}
-.chips{margin:16px 0;gap:6px}.chips li{font-size:13px}.flow{font-size:clamp(13px,1.6vw,18px)}.stats b{font-size:32px}
-.socs{display:inline-flex;gap:10px;margin:8px 0}.soc{width:36px;height:36px;display:grid;place-items:center;border:1px solid var(--line);border-radius:50%;transition:.25s}.soc svg{width:19px}.soc:hover{background:var(--pu);transform:translateY(-3px)}
-.hero{display:grid;grid-template-columns:1.1fr .9fr;place-content:normal;align-items:center;justify-items:start;text-align:left;min-height:min(640px,calc(100svh - 70px));max-width:none;padding:32px 6vw}
-.copy{display:grid;gap:14px}.hero h1{font-size:clamp(32px,4.6vw,60px);line-height:1.1;max-width:11ch}.brand{color:var(--or);font-weight:800}
-.stage{justify-self:center;display:flex;align-items:center}.phone{width:clamp(90px,11vw,160px);aspect-ratio:9/17;border-radius:20px;border:1px solid #fff5;background:linear-gradient(200deg,#8b3dff,#15121d 60%,#ff6a1f);box-shadow:0 30px 60px #0009}
-.p1{transform:rotate(-9deg) translateX(24px);opacity:.6}.p3{transform:rotate(9deg) translateX(-24px);opacity:.6}.p2{width:clamp(130px,15vw,215px);z-index:1;position:relative;padding:14px;font-size:12px}.p2 i{font-style:normal}
-.p2 b{position:absolute;left:50%;top:50%;width:70%;aspect-ratio:1;translate:-50% -50%;border-radius:50%;border:12px double #fff9;animation:focus 4s ease-in-out infinite alternate}@keyframes focus{to{scale:.7}}
-.strip{height:26px;background:repeating-linear-gradient(90deg,#fff3 0 14px,transparent 14px 28px) center/100% 10px no-repeat,#15121d;transform:skewY(-1.2deg)}
-#about{display:grid;grid-template-columns:1fr 1.1fr;gap:0 48px}#about h2{grid-row:span 2}.flow{grid-column:1/-1}
-.duo{grid-template-columns:1.15fr .85fr;align-items:start}.duo .card+.card{margin-top:48px}
-#work{max-width:none;background:#110e18;clip-path:polygon(0 24px,100% 0,100% 100%,0 100%)}
-#projects{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:12px}#projects>*{flex:0 0 min(250px,72vw);scroll-snap-align:start}
-#projects>:nth-child(even){margin-top:28px}#projects.open{display:grid}#projects.open>*{margin:0}.shot{aspect-ratio:4/5;overflow:hidden}.shot video{width:100%;height:100%;object-fit:cover}dl{font-size:11px}
-.time{display:flex;flex-wrap:wrap;border:0}.time li{flex:1 1 190px;border-top:2px solid var(--pu);padding:20px 16px 12px 0}.time li::before{left:0;top:-8px}
-blockquote{margin:0;font-size:14px}.follow{text-align:center}.follow p{margin:auto}
-.split{display:grid;grid-template-columns:.7fr 1.3fr;gap:40px;align-items:start}.split form{margin:0}
-fieldset{border:0;padding:0;display:flex;flex-wrap:wrap;gap:8px;min-width:0}legend{font-size:13px;margin-bottom:8px}label{font-size:13px}
-.chk input{position:absolute;opacity:0;width:1px}.chk span{display:block;border:1px solid var(--line);border-radius:30px;padding:7px 13px;cursor:pointer}.chk input:checked+span{background:var(--pu)}.chk input:focus-visible+span{outline:2px solid #fff}
+fieldset{border:0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+legend{font-size:12px;margin-bottom:6px}
+.chk input{position:absolute;opacity:0;width:1px}
+.chk span{display:block;border:1px solid var(--line);border-radius:30px;padding:6px 11px;font-size:11px;cursor:pointer}
+.chk input:checked+span{background:#6d3bc5;border-color:#a17aff}
 .hp{position:absolute;left:-9999px}
-#thanks{position:fixed;inset:0;z-index:20;background:#09080df7;display:grid;place-items:center;text-align:center;padding:24px;overflow:auto}#thanks[hidden],.wa-link[hidden]{display:none}#thanks p{margin:auto}#thanks .row{justify-content:center}
-footer{display:flex;flex-wrap:wrap;justify-content:space-between;gap:20px;text-align:left;border-top:1px solid var(--line);padding:32px 5vw 80px;font-size:13px}footer nav{display:flex;position:static;flex-direction:row;flex-wrap:wrap;background:none;padding:0}footer small{width:100%}
-h2.pre{opacity:0;translate:0 16px}h2{transition:opacity .6s,translate .6s}
-@media(max-width:860px){header .socs{margin-left:auto;gap:6px}header .socs .soc{width:32px;height:32px}header>.btn{display:none}footer nav{display:flex}
-.hero,#about,.split,.duo{grid-template-columns:minmax(0,1fr)}.hero{padding:28px 5vw}.stage{margin-top:20px}.duo .card+.card{margin-top:0}section{padding:40px 5vw}h2{font-size:clamp(24px,6.5vw,28px)}.hero h1{font-size:clamp(32px,9vw,38px)}}
-
-/* VSM polish pass: compact type, stronger hierarchy and editorial layouts */
-:root{--bg:#08080c;--card:#12121a;--ink:#f7f6fb;--mute:#aaa8b8;--or:#ff7138;--pu:#9565ff;--line:#292735;--surface:#101018}
-body{font-size:14px;line-height:1.65;background:radial-gradient(ellipse at 78% 4%,#29164a33,transparent 34%),var(--bg)}
-header{backdrop-filter:blur(18px);padding:10px clamp(18px,4vw,56px);gap:18px}
-header b{letter-spacing:.08em;font-size:1rem}nav{gap:clamp(10px,1.5vw,22px);font-size:12px}nav a{color:#d7d3e1;transition:color .2s}nav a:hover{color:var(--or)}
-section{width:min(100%,1320px);padding:clamp(42px,5.5vw,76px) clamp(20px,5vw,68px)}
-h1{font-family:Manrope,sans-serif;letter-spacing:-.065em;font-size:clamp(34px,5vw,66px)!important;line-height:1.02!important;max-width:12ch;font-weight:800}
-h2{font-family:Manrope,sans-serif;font-size:clamp(24px,3vw,35px)!important;letter-spacing:-.045em;line-height:1.14;max-width:19ch}
-h3{font-family:Manrope,sans-serif;letter-spacing:-.02em}
-p{line-height:1.75;color:#b9b6c4}
-.hero{min-height:min(680px,calc(100svh - 64px));padding:clamp(36px,6vw,86px) clamp(22px,7vw,100px);gap:clamp(24px,5vw,70px);background:linear-gradient(110deg,#09080de8 8%,#09080d88 58%,#09080d33),radial-gradient(ellipse at 72% 52%,#6c36a955,transparent 42%)}
-.hero .copy{max-width:610px;gap:17px}.hero .copy>p:not(.brand){font-size:clamp(14px,1.25vw,17px);max-width:46ch}.hero .brand{font-size:12px;letter-spacing:.13em;text-transform:uppercase;color:#ff9a71}.hero .row{margin-top:5px}.hero .btn{padding:11px 18px}
-.stage{min-width:0;filter:drop-shadow(0 24px 45px #0008)}.phone{background:linear-gradient(145deg,#a16cff 0%,#211432 48%,#f36b36 100%);border-color:#ffffff30}.p2{background:linear-gradient(160deg,#2b1948,#111018 60%,#8a351d);box-shadow:0 24px 55px #0009}.p2 i{font-size:10px;letter-spacing:.12em;color:#ffb08e}
-.strip{height:18px;opacity:.7}
-#about{grid-template-columns:minmax(220px,.85fr) minmax(0,1.15fr);gap:14px 52px;align-items:start}#about h2{grid-row:auto;margin:0}#about .flow{font-size:clamp(12px,1.3vw,16px);letter-spacing:.02em;line-height:1.8;margin:12px 0;padding:15px 18px;border-left:2px solid var(--or);background:linear-gradient(90deg,#ff713812,transparent)}
-.grid{gap:16px;margin-top:22px}.duo{grid-template-columns:repeat(2,minmax(0,1fr));align-items:stretch}.duo .card{padding:clamp(18px,2vw,26px);border:1px solid #383044;border-top:2px solid var(--pu);border-radius:18px;background:linear-gradient(145deg,#171421,#101017)}.duo .card+.card{margin-top:24px;border-top-color:var(--or)}.card{box-shadow:0 14px 40px #0002}.card h2{font-size:clamp(20px,2vw,25px)!important;max-width:20ch}.chips li{background:#ffffff05;border-color:#373242;color:#d4d0dc;padding:6px 11px;font-size:11px}.btn{border-radius:9px;box-shadow:0 8px 20px #ff71381a}.btn:hover{box-shadow:0 10px 28px #ff713833}
-#showreel .card{min-height:150px;display:grid;align-content:center;padding:26px;background:linear-gradient(120deg,#211533,#14111b 60%,#321b14);border-color:#3b304a}#showreel .card p{color:#e1dbe9}#showreel .card code{color:#ffb08e}
-#work{width:100%;max-width:none;clip-path:none;border-block:1px solid #24202d;background:radial-gradient(ellipse at 85% 20%,#3a1b512b,transparent 35%),#100e15;padding-inline:max(5vw,calc((100vw - 1180px)/2))}#projects{gap:14px;margin-top:22px;scrollbar-color:#5c426e #17131e}#projects>*{flex-basis:min(260px,76vw)}#projects>:nth-child(even){margin-top:16px}.shot{aspect-ratio:4/4.8;border:1px solid #ffffff12;border-radius:13px;background:linear-gradient(145deg,#3a2256,#17131f 58%,#7b351d);font-size:1.8rem;color:#fff;text-shadow:0 2px 12px #000}.shot:hover{filter:brightness(1.15)}#projects .card{padding:13px;border-radius:16px}#projects .card h3{font-size:15px}#projects .card>p{font-size:11px}#projects dl{font-size:10px;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}#projects dl div{padding:7px 8px;border-radius:8px;background:#ffffff07}#projects dd{font-size:11px;color:#fff;overflow-wrap:anywhere}#projects a:not(.shot){font-size:12px;color:#ff9a71;text-decoration:none}
-#filters{gap:7px}#filters .btn{padding:8px 13px;font-size:11px}#all{padding:9px 14px}
-.stats{width:min(100%,1180px);display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.stats>div{padding:18px 10px;border:1px solid var(--line);border-radius:14px;background:#ffffff04;color:#c9c4d2;font-size:12px}.stats b{font-size:27px;color:var(--or);margin-bottom:3px}
-.time{gap:10px}.time li{flex:1 1 180px;padding:16px 14px 14px;background:#ffffff04;border:1px solid var(--line);border-top:2px solid var(--pu);border-radius:12px}.time li::before{display:none}.time h3{font-size:14px}.time p{font-size:12px}
-#follow{padding-block:46px;background:linear-gradient(120deg,#25153b66,#16101866);border-block:1px solid var(--line)}#follow h2{margin-inline:auto}#follow .socs{margin-top:16px}
-.split{grid-template-columns:minmax(220px,.75fr) minmax(0,1.25fr);gap:clamp(24px,5vw,70px)}.split>div{position:sticky;top:100px}.split form{padding:clamp(16px,2.4vw,28px);border:1px solid var(--line);border-radius:18px;background:linear-gradient(145deg,#15121d,#0e0d13);box-shadow:0 18px 55px #0003;gap:12px}label{font-size:12px;color:#d9d5e0}input,select,textarea{border-radius:8px;background:#0c0b11;border-color:#34303d;padding:11px 12px;font-size:14px}input:focus,select:focus,textarea:focus{outline:2px solid #9565ff66;border-color:var(--pu)}textarea{resize:vertical}.chk span{font-size:11px;padding:7px 10px}.chk input:checked+span{background:#6d3bc5;border-color:#a17aff}.split form button{width:100%}#note{font-size:12px}
-.cta{padding:44px 20px;background:radial-gradient(ellipse at 50% 0%,#9656ff55,transparent 60%),linear-gradient(120deg,#211533,#24130f);border-block:1px solid #382744}.cta h2{font-size:clamp(23px,3vw,34px)!important}
-footer{padding:34px clamp(20px,5vw,68px) 52px;align-items:center}footer b{font-size:13px;letter-spacing:.07em;color:#fff}footer p{font-size:12px}footer nav{gap:14px}footer small{color:#777482;font-size:11px}
-.wa{border-radius:999px;padding:10px 15px;font-size:12px;bottom:calc(8px + env(safe-area-inset-bottom,0px));right:12px}
-#thanks>div{max-width:560px;padding:30px;border:1px solid var(--line);border-radius:18px;background:#14111b;box-shadow:0 20px 80px #0008}#thanks h2{font-size:clamp(22px,4vw,32px)!important}
-@media(max-width:860px){header{padding:9px 16px;gap:8px}header b{font-size:14px}header .socs{margin-left:auto}header .socs .soc{width:31px;height:31px}header>.btn{display:none}nav{font-size:13px}section{padding:40px 20px}.hero{grid-template-columns:minmax(0,1fr);min-height:auto;padding:54px 22px 38px;gap:20px}.hero .copy{max-width:620px}.hero h1{font-size:clamp(34px,9vw,48px)!important;max-width:13ch}.stage{justify-self:center;margin:10px auto 0;transform:scale(.82);transform-origin:top center;height:160px}#about{grid-template-columns:1fr;gap:12px}#about .flow{grid-column:auto}.duo{grid-template-columns:1fr}.duo .card+.card{margin-top:0}.split{grid-template-columns:1fr;gap:20px}.split>div{position:static}.stats{grid-template-columns:repeat(3,minmax(0,1fr))}.stats>div{font-size:10px}.stats b{font-size:23px}#work{padding-inline:20px}footer{padding-inline:20px}footer nav{display:flex;position:static;flex-direction:row;flex-wrap:wrap;background:none;padding:0}}
-@media(max-width:480px){.hero .row{gap:8px}.hero .btn{padding:10px 13px;font-size:12px}.stage{transform:scale(.72);height:135px}.stats{grid-template-columns:1fr}.stats>div{display:flex;align-items:center;justify-content:center;gap:10px}.stats b{margin:0}.time li{flex-basis:100%}#filters{flex-wrap:wrap}.split form{padding:15px}.chk span{padding:6px 8px}}
-@media(prefers-reduced-motion:reduce){h2{transition:none}h2.pre{opacity:1;translate:none}}
-
+#note{color:#ffc49f;white-space:pre-wrap;font-size:12px}
+#thanks{position:fixed;inset:0;z-index:20;background:#09080df7;display:grid;place-items:center;text-align:center;padding:24px}
+#thanks[hidden],.wa-link[hidden]{display:none}
+#thanks>div{max-width:560px;padding:30px;border:1px solid var(--line);border-radius:18px;background:#14111b}
+.wa{position:fixed;right:14px;bottom:calc(14px + env(safe-area-inset-bottom,0px));background:#25d366;color:#08160d;z-index:8;border-radius:999px;padding:10px 16px}
+footer{padding:34px clamp(20px,5vw,68px) 80px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:20px;border-top:1px solid var(--line);font-size:12px;color:var(--mute)}
+.socs{display:inline-flex;gap:10px}
+.soc{width:34px;height:34px;display:grid;place-items:center;border:1px solid var(--line);border-radius:50%}
+.soc svg{width:18px}
+@media(max-width:860px){
+  #menu{display:block;background:none;border:1px solid var(--line);color:#fff;border-radius:8px;padding:6px 10px}
+  nav{display:none;position:absolute;top:100%;left:0;right:0;background:var(--bg);flex-direction:column;padding:18px 5vw}
+  nav.open{display:flex}
+  .hero,.duo,.split{grid-template-columns:1fr}
+  .stats{grid-template-columns:1fr}
+}
 </style>
 </head>
 <body>
-<header><b>VSM</b><nav id="nav"><a href="#home">Home</a><a href="#about">About Us</a><a href="#services">Services</a><a href="#creators">For Creators</a><a href="#business">For Businesses</a><a href="#work">Our Work</a><a href="#contact">Contact</a></nav><span class="socs"><a class="soc" href="https://www.instagram.com/vsm.content?lqvp=MWZjY3loMHcwM2Q0bg==" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2.5" y="2.5" width="19" height="19" rx="5.5"/><circle cx="12" cy="12" r="4.5"/><circle cx="17.6" cy="6.4" r="1.3" fill="currentColor" stroke="none"/></svg></a><a class="soc" href="https://www.facebook.com/profile.php?id=61598407253374" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M24 12a12 12 0 10-13.9 11.9v-8.4H7.1V12h3V9.4c0-3 1.8-4.7 4.5-4.7 1.3 0 2.7.2 2.7.2v3h-1.5c-1.5 0-2 .9-2 1.9V12h3.4l-.5 3.5h-2.8v8.4A12 12 0 0024 12z"/></svg></a></span><a class="btn" href="#contact">Let’s Talk</a><button id="menu" aria-label="Open menu">☰</button></header>
+<header>
+  <b>VSM</b>
+  <nav id="nav">
+    <a href="#home">Home</a>
+    <a href="#about">About Us</a>
+    <a href="#services">Services</a>
+    <a href="#creators">For Creators</a>
+    <a href="#business">For Businesses</a>
+    <a href="#work">Our Work</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <a class="btn" href="#contact">Let’s Talk</a>
+  <button id="menu" aria-label="Open menu">☰</button>
+</header>
 
 <section class="hero" id="home">
-<div class="copy"><p class="brand">VSM Content Production, Panipat</p><h1>CREATE. CAPTURE. GROW.</h1>
-<p>From Creative Concepts to Powerful Content. We Make Your Vision Visible.</p>
-<div class="row"><a class="btn" href="#work">Explore Our Work</a><a class="btn ghost" href="#contact">Start Your Project</a></div></div>
-<div class="stage" aria-hidden="true"><div class="phone p1"></div><div class="phone p2"><i>● REC</i><b></b></div><div class="phone p3"></div></div>
+  <div>
+    <p class="brand">VSM Content Production, Panipat</p>
+    <h1>CREATE. CAPTURE. GROW.</h1>
+    <p>From Creative Concepts to Powerful Content. We Make Your Vision Visible.</p>
+    <div class="row">
+      <a class="btn" href="#work">Explore Our Work</a>
+      <a class="btn ghost" href="#contact">Start Your Project</a>
+    </div>
+  </div>
+  <div class="stage" aria-hidden="true">
+    <div class="phone p1"></div>
+    <div class="phone p2"><i>● REC</i></div>
+    <div class="phone p3"></div>
+  </div>
 </section>
-<div class="strip" aria-hidden="true"></div>
-<section id="about"><h2>More Than Just Content. We Build Your Digital Presence.</h2>
-<p>VSM Content Production is an end-to-end content production partner in Panipat. We take your idea through planning, shooting, editing and publishing, then help you learn from the results.</p>
-<div id="services"><ul class="chips" data-list="Creative Concept Development|Content Ideas & Research|Script Writing|Video Shoot & Production|Professional Video Editing|Reels & Short-form Videos|Ad Film Production|Product Photography & Videography|Social Media Content Strategy|Captions & Content Planning|Publishing Support|Audience Engagement Strategy|Brand Building|Social Media Growth Support"></ul></div>
-<div class="flow">IDEA → CONCEPT → SCRIPT → SHOOT → EDIT → OPTIMIZE → PUBLISH → GROW</div>
-<p>No one can guarantee virality. We use creative strategy, strong hooks, storytelling and content optimisation to improve your reach and engagement.</p></section>
 
-<section><div class="grid duo">
-<article class="card" id="creators"><h2>Your Creativity Deserves a Bigger Audience.</h2><p>For Instagram creators, influencers, personal brands, YouTubers, local and aspiring creators. We help you find your identity, raise your video quality, post consistently and reach more people.</p><ul class="chips" data-list="Viral-style Reel Concepts|Trending Content Ideas|Personal Branding|Reel Script Writing|Professional Video Shooting|Cinematic Editing|Instagram Reels Production|Storytelling Content|Podcast Clips|YouTube Shorts|Content Calendar|Consistent Content Planning|Social Media Growth Strategy|Publishing Guidance"></ul><a class="btn" href="#contact" data-role="Content Creator">Let’s Build Your Creator Brand</a></article>
-<article class="card" id="business"><h2>Turn Your Business Into a Brand People Remember.</h2><p>For shopkeepers, clothing stores, restaurants and cafes, salons, gyms, real estate, showrooms, local brands, startups and retail. We show your products and services well, build trust and generate customer interest.</p><ul class="chips" data-list="Professional Advertisement Reels|Product Promotion Videos|Shop & Store Promotional Videos|Cinematic Business Shoots|Brand Introduction Videos|Product Videography|Customer Attraction Campaigns|Offer & Discount Promotion Reels|Business Storytelling|Social Media Advertisement Creatives|Brand Awareness Content|Festival & Seasonal Campaigns"></ul><a class="btn" href="#contact" data-role="Business Owner">Grow Your Business With Us</a></article>
-</div></section>
+<section id="about">
+  <h2>More Than Just Content. We Build Your Digital Presence.</h2>
+  <p>VSM Content Production is an end-to-end content production partner in Panipat.</p>
+  <div id="services"><ul class="chips" data-list="Creative Concept Development|Script Writing|Video Shoot & Production|Professional Video Editing|Reels & Short-form Videos|Ad Film Production|Brand Building"></ul></div>
+  <div class="flow">IDEA → CONCEPT → SCRIPT → SHOOT → EDIT → OPTIMIZE → PUBLISH → GROW</div>
+</section>
 
-<section id="showreel"><h2>Showreel</h2><div id="reel" class="card"><p><strong>Behind every great reel is a thoughtful production process.</strong><br>Our showreel is being curated. Explore the project gallery below to see our work.</p></div></section>
+<section>
+  <div class="grid duo">
+    <article class="card" id="creators">
+      <h2>Your Creativity Deserves a Bigger Audience.</h2>
+      <p>For Instagram creators, influencers, and YouTubers.</p>
+      <a class="btn" href="#contact" data-role="Content Creator">Let’s Build Your Creator Brand</a>
+    </article>
+    <article class="card" id="business">
+      <h2>Turn Your Business Into a Brand People Remember.</h2>
+      <p>For shopkeepers, cafes, gyms, showrooms, and local brands.</p>
+      <a class="btn" href="#contact" data-role="Business Owner">Grow Your Business With Us</a>
+    </article>
+  </div>
+</section>
 
-<section id="work"><h2>Our portfolio</h2><div class="row" id="filters"></div><div class="grid" id="projects"></div><p style="margin-top:24px"><button class="btn ghost" id="all">View All Projects</button></p></section>
+<section id="work">
+  <h2>Our portfolio</h2>
+  <div class="row" id="filters"></div>
+  <div class="grid" id="projects"></div>
+</section>
 
-<section class="stats" id="stats"><div><b data-n="14">14</b>services</div><div><b data-n="7">7</b>step process</div><div><b data-n="2">2</b>tracks: creators and businesses</div></section>
+<section class="stats">
+  <div><b>14</b>services</div>
+  <div><b>7</b>step process</div>
+  <div><b>2</b>tracks</div>
+</section>
 
-<section><h2>Your Ideas. Our Production. One Powerful Result.</h2><ul class="chips" data-list="Complete Production Support|Creative & Unique Concepts|Professional Video Quality|Storytelling That Connects|Creator & Business Focused|Local Panipat Market Understanding|Strategy Beyond Just Shooting|End-to-End Content Solutions"></ul></section>
+<section>
+  <h2>How we work</h2>
+  <ol class="time" id="steps"></ol>
+</section>
 
-<section><h2>How we work</h2><ol class="time" id="steps"></ol></section>
+<div class="cta">
+  <h2>Have an idea? Let’s film it.</h2>
+  <a class="btn" href="#contact">Start Your Project</a>
+</div>
 
-<section><h2>Good content starts with a good collaboration.</h2><p>Every project begins by understanding your goals, audience and story. We keep the process clear—from the first idea to the final delivery.</p></section>
+<section id="contact" class="split">
+  <div>
+    <h2>Ready to Create Something Amazing?</h2>
+    <p>Panipat, Haryana, India.</p>
+    <div class="socs">
+      <a class="soc" href="https://www.instagram.com/vsm.content" target="_blank" rel="noopener" aria-label="Instagram">IG</a>
+      <a class="soc" href="https://www.facebook.com/profile.php?id=61598407253374" target="_blank" rel="noopener" aria-label="Facebook">FB</a>
+    </div>
+  </div>
+  <form id="form">
+    <label>Full Name<input name="name" type="text" required></label>
+    <label>Mobile Number<input name="mobile" type="tel" required></label>
+    <label>WhatsApp Number<input name="whatsapp" type="tel" required></label>
+    <label>Customer Type
+      <select name="type" id="role" required>
+        <option value="">Choose</option>
+        <option>Content Creator</option>
+        <option>Business Owner</option>
+      </select>
+    </label>
+    <label class="wide">Project Description<textarea name="description" rows="4" required></textarea></label>
+    <input name="website" class="hp" tabindex="-1" autocomplete="off">
+    <div class="wide"><button class="btn">Submit Inquiry</button></div>
+    <p class="wide" id="note" role="alert"></p>
+  </form>
+</section>
 
-<section><h2>Questions people ask</h2>
-<details><summary>Can you guarantee my reel will go viral?</summary><p>No. We improve the hook, story and editing to give it a better chance.</p></details>
-<details><summary>I don’t have an idea or script. Can you still help?</summary><p>Yes. Research, concepts and scripts are part of our service.</p></details>
-<details><summary>Do you shoot at my shop?</summary><p>Tell us your location and what you want to show, and we’ll plan the shoot with you.</p></details>
-<details><summary>How much does it cost?</summary><p>It depends on the scope. Share your budget range in the form and we’ll suggest a plan.</p></details></section>
+<div id="thanks" role="dialog" aria-modal="true" hidden>
+  <div>
+    <h2>THANK YOU FOR CONNECTING WITH VSM!</h2>
+    <p>Your inquiry has been prepared.</p>
+    <div class="row">
+      <button class="btn" id="home-btn">Back to Home</button>
+      <a class="btn ghost wa-link" href="#" target="_blank" rel="noopener">WhatsApp</a>
+    </div>
+  </div>
+</div>
 
-<div class="cta"><h2>Have an idea? Let’s film it.</h2><a class="btn" href="#contact">Start Your Project</a></div>
-
-<section id="follow" class="follow"><h2>Follow VSM</h2><p>See our latest work and behind the scenes.</p><span class="socs"><a class="soc" href="https://www.instagram.com/vsm.content?lqvp=MWZjY3loMHcwM2Q0bg==" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2.5" y="2.5" width="19" height="19" rx="5.5"/><circle cx="12" cy="12" r="4.5"/><circle cx="17.6" cy="6.4" r="1.3" fill="currentColor" stroke="none"/></svg></a><a class="soc" href="https://www.facebook.com/profile.php?id=61598407253374" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M24 12a12 12 0 10-13.9 11.9v-8.4H7.1V12h3V9.4c0-3 1.8-4.7 4.5-4.7 1.3 0 2.7.2 2.7.2v3h-1.5c-1.5 0-2 .9-2 1.9V12h3.4l-.5 3.5h-2.8v8.4A12 12 0 0024 12z"/></svg></a></span></section>
-<section id="contact" class="split"><div><h2>Ready to Create Something Amazing?</h2><p>Tell us about your project. We are based in Panipat, Haryana.</p><span class="socs"><a class="soc" href="https://www.instagram.com/vsm.content?lqvp=MWZjY3loMHcwM2Q0bg==" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2.5" y="2.5" width="19" height="19" rx="5.5"/><circle cx="12" cy="12" r="4.5"/><circle cx="17.6" cy="6.4" r="1.3" fill="currentColor" stroke="none"/></svg></a><a class="soc" href="https://www.facebook.com/profile.php?id=61598407253374" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M24 12a12 12 0 10-13.9 11.9v-8.4H7.1V12h3V9.4c0-3 1.8-4.7 4.5-4.7 1.3 0 2.7.2 2.7.2v3h-1.5c-1.5 0-2 .9-2 1.9V12h3.4l-.5 3.5h-2.8v8.4A12 12 0 0024 12z"/></svg></a></span></div>
-<form id="form"><label>Full Name<input name="name" type="text" required></label><label>Mobile Number<input name="mobile" type="tel" inputmode="tel" autocomplete="tel" placeholder="10-digit mobile number" required></label><label>WhatsApp Number<input name="whatsapp" type="tel" inputmode="tel" placeholder="WhatsApp number with country code if needed" required></label><label>Instagram ID<input name="instagram" type="text" placeholder="@yourusername"></label><label>Customer Type<select name="type" id="role" required><option value="">Choose</option><option>Content Creator</option><option>Business Owner</option></select></label><label>Business / Creator Name<input name="business" type="text" required></label><label>City<input name="city" type="text" required></label><label>Approximate Monthly Budget<select name="budget"  required><option value="">Choose</option><option>Not sure yet</option><option>Under ₹5,000</option><option>₹5,000–15,000</option><option>₹15,000–40,000</option><option>Above ₹40,000</option></select></label><fieldset class="wide"><legend>Services Required</legend><label class="chk"><input type="checkbox" name="services" value="Reel Production"><span>Reel Production</span></label><label class="chk"><input type="checkbox" name="services" value="Business Advertisement"><span>Business Advertisement</span></label><label class="chk"><input type="checkbox" name="services" value="Video Shooting"><span>Video Shooting</span></label><label class="chk"><input type="checkbox" name="services" value="Video Editing"><span>Video Editing</span></label><label class="chk"><input type="checkbox" name="services" value="Script Writing"><span>Script Writing</span></label><label class="chk"><input type="checkbox" name="services" value="Content Strategy"><span>Content Strategy</span></label><label class="chk"><input type="checkbox" name="services" value="Personal Branding"><span>Personal Branding</span></label><label class="chk"><input type="checkbox" name="services" value="Complete Content Production"><span>Complete Content Production</span></label><label class="chk"><input type="checkbox" name="services" value="Other"><span>Other</span></label></fieldset><label class="wide">Project Description<textarea name="description" rows="4" maxlength="2000" placeholder="Tell us about your idea, business and goals..." required></textarea></label><label>Preferred Contact Method<select name="contact"  required><option value="">Choose</option><option>Phone call</option><option>WhatsApp</option><option>Instagram</option></select></label><input name="website" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true"><div class="wide"><button class="btn">Submit Inquiry</button></div><p class="wide" id="note" role="alert"></p></form></section>
-<div id="thanks" role="dialog" aria-modal="true" aria-labelledby="ty" hidden><div><h2 id="ty">THANK YOU FOR CONNECTING WITH VSM!</h2><p>Your inquiry has been received. Our team will review your requirements and get in touch with you soon.</p><span class="socs"><a class="soc" href="https://www.instagram.com/vsm.content?lqvp=MWZjY3loMHcwM2Q0bg==" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2.5" y="2.5" width="19" height="19" rx="5.5"/><circle cx="12" cy="12" r="4.5"/><circle cx="17.6" cy="6.4" r="1.3" fill="currentColor" stroke="none"/></svg></a><a class="soc" href="https://www.facebook.com/profile.php?id=61598407253374" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M24 12a12 12 0 10-13.9 11.9v-8.4H7.1V12h3V9.4c0-3 1.8-4.7 4.5-4.7 1.3 0 2.7.2 2.7.2v3h-1.5c-1.5 0-2 .9-2 1.9V12h3.4l-.5 3.5h-2.8v8.4A12 12 0 0024 12z"/></svg></a></span><div class="row"><button class="btn" id="home-btn">Back to Home</button><a class="btn ghost wa-link" href="#" target="_blank" rel="noopener">WhatsApp</a></div></div></div>
-<footer><div><b>VSM CONTENT PRODUCTION</b><p>Turning Ideas Into Impactful Content.</p><p>Panipat, Haryana, India.</p></div><nav aria-label="Footer"><a href="#home">Home</a><a href="#about">About</a><a href="#creators">Creators</a><a href="#business">Businesses</a><a href="#work">Portfolio</a><a href="#contact">Contact</a></nav><span class="socs"><a class="soc" href="https://www.instagram.com/vsm.content?lqvp=MWZjY3loMHcwM2Q0bg==" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2.5" y="2.5" width="19" height="19" rx="5.5"/><circle cx="12" cy="12" r="4.5"/><circle cx="17.6" cy="6.4" r="1.3" fill="currentColor" stroke="none"/></svg></a><a class="soc" href="https://www.facebook.com/profile.php?id=61598407253374" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M24 12a12 12 0 10-13.9 11.9v-8.4H7.1V12h3V9.4c0-3 1.8-4.7 4.5-4.7 1.3 0 2.7.2 2.7.2v3h-1.5c-1.5 0-2 .9-2 1.9V12h3.4l-.5 3.5h-2.8v8.4A12 12 0 0024 12z"/></svg></a></span><small>© 2026 VSM Content Production. All Rights Reserved.</small></footer>
+<footer>
+  <b>VSM CONTENT PRODUCTION</b>
+  <small>© 2026 VSM Content Production. All Rights Reserved.</small>
+</footer>
 <a class="btn wa wa-link" id="wa" href="#contact" target="_blank" rel="noopener">WhatsApp</a>
 
 <script>
-/* EDIT HERE. whatsapp: country code + number, digits only, e.g. 91XXXXXXXXXX */
-const SITE={whatsapp:"",showreel:""};
-/* cat: "Creator Content" or "Business Ads" (provisional, please correct). thumb/video: file or data URL */
-const M={views:"Add actual views",likes:"Add actual likes",comments:"Add actual comments",rate:"Add actual rate"};
-const P=["FTCyXCLLn","IAenoaI-_","D_panAfxf","EJn2vnkP1","Ghd-VMyR9","IS9VkVG7B","GfXTJX4j-","D0hd6WaFo"].map((id,i)=>({...M,title:"Project "+(i+1),cat:"Uncategorized",url:"https://www.instagram.com/share/"+id,thumb:"",video:""}));
-P.push({title:"Project 9",soon:true},{title:"Project 10",soon:true});
+const SITE = { whatsapp: "", showreel: "" };
+const PROJECTS = [
+  { title: "Creator Reel Concept", cat: "Creator Content", url: "https://instagram.com", views: "Pending", rate: "Pending" },
+  { title: "Local Store Ad Film", cat: "Business Ads", url: "https://instagram.com", views: "Pending", rate: "Pending" }
+];
+const STEPS = ["Brief", "Script", "Shoot", "Edit", "Review", "Publish", "Iterate"];
 
-const $=s=>document.querySelector(s);
-const el=(tag,html,cls)=>{const e=document.createElement(tag);e.innerHTML=html;if(cls)e.className=cls;return e};
-document.querySelectorAll("[data-list]").forEach(u=>u.dataset.list.split("|").forEach(t=>u.append(el("li",t))));
-[["Discover","Understand the creator or business, goals and audience."],["Plan","Develop concepts, ideas and content strategy."],["Create","Write scripts and plan the production."],["Shoot","Professional video production."],["Edit","Editing, sound design, colour grading and captions."],["Publish","Prepare content for social media."],["Optimize","Study performance and improve future content."]].forEach((s,i)=>$("#steps").append(el("li",`<h3>0${i+1} — ${s[0]}</h3><p>${s[1]}</p>`)));
+document.querySelectorAll("[data-list]").forEach(el => {
+  el.innerHTML = el.dataset.list.split("|").map(t => `<li>${t}</li>`).join("");
+});
 
-let cat="All",all=false;
-function draw(){
- const list=P.filter(p=>cat=="All"||p.cat==cat);
- $("#projects").replaceChildren(...list.map(p=>{
-  if(p.soon)return el("article",`<div class="shot">+</div><h3>${p.title}</h3><p>Space for your next project</p>`,"card");
-  const c=el("article",`<a class="shot" href="${p.url}" target="_blank" rel="noopener" aria-label="Play ${p.title}">▶</a><h3>${p.title}</h3><p>${p.cat}</p><dl><div>Views<dd>${p.views}</dd></div><div>Likes<dd>${p.likes}</dd></div><div>Comments<dd>${p.comments}</dd></div><div>Engagement<dd>${p.rate}</dd></div></dl><a href="${p.url}" target="_blank" rel="noopener">View on Instagram</a>`,"card");
-  const s=c.querySelector(".shot");
-  if(p.thumb)s.style.backgroundImage=`url("${p.thumb}")`;
-  if(p.video)s.onclick=e=>{e.preventDefault();const v=el("video","","shot");v.src=p.video;v.controls=v.autoplay=v.playsInline=true;s.replaceWith(v)};
-  if(p.video){let v;s.onpointerenter=()=>{v=el("video","");v.src=p.video;v.muted=v.loop=v.playsInline=true;s.textContent="";s.append(v);v.play().catch(()=>{})};s.onpointerleave=()=>{s.textContent="▶"}}
-  return c}));
- $("#projects").classList.toggle("open",all);$("#all").textContent=all?"Show as reel":"View All Projects";
+const stepsEl = document.getElementById("steps");
+if (stepsEl) stepsEl.innerHTML = STEPS.map((s, i) => `<li><b>0${i+1}</b><p>${s}</p></li>`).join("");
+
+const filtersEl = document.getElementById("filters");
+const projectsEl = document.getElementById("projects");
+const cats = ["All", "Creator Content", "Business Ads"];
+
+function renderProjects(cat = "All") {
+  const list = cat === "All" ? PROJECTS : PROJECTS.filter(p => p.cat === cat);
+  projectsEl.innerHTML = list.map(p => `
+    <article class="card">
+      <a class="shot" href="${p.url}" target="_blank" rel="noopener">▶</a>
+      <h3>${p.title}</h3>
+      <dl><div><dt>Views</dt><dd>${p.views}</dd></div><div><dt>Rate</dt><dd>${p.rate}</dd></div></dl>
+    </article>
+  `).join("");
 }
-["All","Creator Content","Business Ads","Uncategorized"].forEach(n=>{const b=el("button",n,"btn"+(n=="All"?"":" ghost"));b.onclick=()=>{cat=n;[...$("#filters").children].forEach(x=>x.classList.toggle("ghost",x!==b));draw()};$("#filters").append(b)});
-$("#all").onclick=()=>{all=!all;draw()};draw();
+if (filtersEl && projectsEl) {
+  filtersEl.innerHTML = cats.map(c => `<button class="btn ghost" data-cat="${c}">${c}</button>`).join("");
+  filtersEl.addEventListener("click", e => {
+    const btn = e.target.closest("[data-cat]");
+    if (btn) renderProjects(btn.dataset.cat);
+  });
+  renderProjects();
+}
 
-$("#menu").onclick=()=>$("#nav").classList.toggle("open");
-$("#nav").onclick=()=>$("#nav").classList.remove("open");
-document.querySelectorAll("[data-role]").forEach(a=>a.onclick=()=>$("#role").value=a.dataset.role);
-if(SITE.showreel)$("#reel").innerHTML=`<video src="${SITE.showreel}" controls playsinline style="width:100%"></video>`;
-const wa=document.querySelectorAll(".wa-link");
-wa.forEach(a=>{if(SITE.whatsapp)a.href="https://wa.me/"+SITE.whatsapp;else a.hidden=true});
-const F=$("#form"),N=$("#note"),start=Date.now();let busy=false,done="";
-F.onsubmit=async e=>{e.preventDefault();if(busy)return;
- const fd=new FormData(F),d=Object.fromEntries(fd);d.services=fd.getAll("services");
- if(!d.services.length){N.textContent="Choose at least one service.";return}
- if(![d.mobile,d.whatsapp].every(v=>/^\+?[\d\s-]{10,18}$/.test(v))){N.textContent="Enter valid mobile and WhatsApp numbers.";return}
- const key=JSON.stringify(d);if(key===done){N.textContent="You have already sent this inquiry.";return}
- d.elapsed=(Date.now()-start)/1000;busy=true;const btn=F.querySelector("button");btn.disabled=true;btn.textContent="Sending…";N.textContent="";
- try{const r=await fetch("/api/inquiry",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(d)});
-  
-const r = await fetch(
-  "https://script.google.com/macros/s/AKfycbywx9WqF9avzb1PeS7ADsTItbDXnWPBN6M0-wwO5VJmBuHgHmCg0bO3epFXLQyQcfQm/exec",
-  {
-    method: "POST",
-    mode: "no-cors",
-    body: JSON.stringify(d)
-  }
-);
+const menuBtn = document.getElementById("menu");
+const navEl = document.getElementById("nav");
+menuBtn?.addEventListener("click", () => navEl?.classList.toggle("open"));
 
-  done=key;F.reset();$("#thanks").hidden=false;$("#home-btn").focus();
- }catch(err){N.textContent="Your inquiry was not sent. Please try again, or message us on Instagram."+(err.message&&!/JSON|fetch/i.test(err.message)?" ("+err.message+")":"")}
- busy=false;btn.disabled=false;btn.textContent="Submit Inquiry"};
-$("#home-btn").onclick=()=>{$("#thanks").hidden=true;location.hash="home"};
-const rv=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.remove("pre");rv.unobserve(x.target)}}));
-document.querySelectorAll("section h2").forEach(x=>{x.classList.add("pre");rv.observe(x)});
+document.querySelectorAll("[data-role]").forEach(a => {
+  a.addEventListener("click", () => {
+    const sel = document.getElementById("role");
+    if (sel) sel.value = a.dataset.role;
+  });
+});
 
-const io=new IntersectionObserver(es=>{if(!es[0].isIntersecting)return;io.disconnect();document.querySelectorAll("[data-n]").forEach(b=>{let i=0;const t=setInterval(()=>{b.textContent=++i;if(i>=b.dataset.n)clearInterval(t)},80)})});
-io.observe($("#stats"));
+const form = document.getElementById("form");
+const thanks = document.getElementById("thanks");
+const note = document.getElementById("note");
+form?.addEventListener("submit", e => {
+  e.preventDefault();
+  const data = new FormData(form);
+  if (data.get("website")) return;
+  const msg = `VSM Inquiry: ${data.get("name")} (${data.get("type")}) - ${data.get("description")}`;
+  const digits = SITE.whatsapp.replace(/\D/g, "");
+  const waUrl = digits ? `https://wa.me/${digits}?text=${encodeURIComponent(msg)}` : "#contact";
+  document.querySelectorAll(".wa-link").forEach(el => {
+    el.href = waUrl;
+    el.hidden = false;
+  });
+  note.textContent = digits ? "" : "SITE.whatsapp set nahi hai; WhatsApp link abhi #contact par ja raha hai.";
+  thanks.hidden = false;
+});
+document.getElementById("home-btn")?.addEventListener("click", () => { thanks.hidden = true; });
 </script>
 </body>
 </html>
